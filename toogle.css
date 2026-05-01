@@ -1,0 +1,60 @@
+body {
+    background-color: #121212; /* Dark background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+/* THE CAPSULE (The Track) */
+.toggle-track {
+    width: 160px;
+    height: 70px;
+    background-color: #1a1a1a;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    cursor: pointer;
+    transition: 0.4s;
+    /* Pushed-in shadow */
+    box-shadow: inset 6px 6px 12px #000, 
+                inset -2px -2px 6px rgba(255,255,255,0.05);
+}
+
+/* THE CIRCLE (The Button) */
+.toggle-circle {
+    width: 60px;
+    height: 60px;
+    background: #222;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s ease-in-out;
+    /* Popped-out shadow */
+    box-shadow: 4px 4px 10px #000, 
+                -1px -1px 5px rgba(255,255,255,0.1);
+}
+
+.toggle-circle span {
+    color: #555; /* Dim text when OFF */
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+/* THE HOVER EFFECT (The Action) */
+.toggle-track:hover {
+    background: linear-gradient(145deg, #2ecc71, #27ae60); /* Turns Green */
+}
+
+.toggle-track:hover .toggle-circle {
+    transform: translateX(90px); /* Moves it to the right */
+    background: #fff; /* Circle turns bright */
+}
+
+.toggle-track:hover span {
+    color: #27ae60; /* Text matches the theme */
+}
