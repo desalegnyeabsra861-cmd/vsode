@@ -1,0 +1,408 @@
+[5/2/2026 11:31 PM] Yeabsra Desalegn: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>For You, Mom ❤️ | A Gift from Dubai to Heart</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(145deg, #fde9e0 0%, #fad3c0 50%, #fbc8b5 100%);
+      font-family: 'Poppins', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1.5rem;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* soft, dreamy background elements (stars & warm glow) */
+    body::before {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      background-image: radial-gradient(circle at 15% 40%, rgba(255,215,150,0.2) 2%, transparent 2.5%),
+                        radial-gradient(circle at 75% 85%, rgba(255,180,120,0.25) 1.8%, transparent 2.2%);
+      background-size: 55px 55px, 70px 70px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* elegant floating light particles */
+    body::after {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      background: radial-gradient(ellipse at 30% 50%, rgba(255,235,200,0.15) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    /* main card container */
+    .gift-card {
+      max-width: 780px;
+      width: 100%;
+      background: rgba(255, 250, 245, 0.96);
+      backdrop-filter: blur(0px);
+      border-radius: 3rem;
+      box-shadow: 0 30px 45px -20px rgba(0, 0, 0, 0.3), 0 8px 20px rgba(0, 0, 0, 0.05), inset 0 1px 0 rgba(255,255,240,0.8);
+      overflow: hidden;
+      transition: transform 0.35s ease, box-shadow 0.4s ease;
+      position: relative;
+      z-index: 2;
+      border: 1px solid rgba(255, 215, 170, 0.5);
+    }
+
+    .gift-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 40px 55px -18px rgba(0, 0, 0, 0.4);
+    }
+
+    /* decorative top border — desert gold */
+    .card-accent {
+      height: 8px;
+      background: linear-gradient(90deg, #EAB87A, #d4af6a, #c29b4a, #EAB87A);
+      width: 100%;
+    }
+
+    /* inner content */
+    .card-inner {
+      padding: 2.5rem 2.2rem 2.8rem;
+    }
+
+    /* dubai inspired ornament */
+    .dubai-badge {
+      display: flex;
+      justify-content: center;
+      gap: 0.4rem;
+      margin-bottom: 1rem;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+      color: #b47c44;
+      font-weight: 500;
+      text-transform: uppercase;
+      background: rgba(228, 184, 110, 0.2);
+      width: fit-content;
+      margin-left: auto;
+      margin-right: auto;
+      padding: 0.35rem 1.2rem;
+      border-radius: 60px;
+      backdrop-filter: blur(2px);
+    }
+
+    .dubai-badge span {
+      font-size: 1.2rem;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', 'Georgia', serif;
+      font-size: 2.6rem;
+      font-weight: 700;
+      color: #5e2e1c;
+      text-align: center;
+      margin: 0.5rem 0 0.2rem;
+      letter-spacing: -0.3px;
+      background: linear-gradient(125deg, #a6562c, #ce7a45);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .subhead {
+      text-align: center;
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: #b5653b;
+      border-bottom: 2px dashed #f3cd9b;
+      display: inline-block;
+      width: auto;
+      margin: 0 auto 1rem auto;
+      padding-bottom: 6px;
+    }
+
+    .heart-icon {
+      font-size: 2rem;
+      display: inline-block;
+      animation: gentleBeat 1.8s ease-in-out infinite;
+      margin: 0 6px;
+    }
+
+    @keyframes gentleBeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.12); text-shadow: 0 0 5px #ffb37c; }
+    }
+[5/2/2026 11:31 PM] Yeabsra Desalegn: .message-section {
+      margin: 1.8rem 0 1.5rem;
+      background: #fffaf5;
+      padding: 1.5rem 1.8rem;
+      border-radius: 2rem;
+      box-shadow: inset 0 1px 3px #ffe3cc, 0 6px 12px -8px rgba(0, 0, 0, 0.08);
+      border: 1px solid #ffe2ca;
+    }
+
+    .message-section p {
+      font-size: 1.08rem;
+      line-height: 1.65;
+      color: #3a2a22;
+      margin-bottom: 1rem;
+      font-weight: 450;
+    }
+
+    .message-section p:last-child {
+      margin-bottom: 0;
+    }
+
+    .highlight-mom {
+      font-weight: 700;
+      color: #c25d3a;
+      background: linear-gradient(120deg, #ffecd9, #ffe0ca);
+      padding: 0 6px;
+      border-radius: 20px;
+    }
+
+    /* "code" love block — perfectly merging coding & emotion */
+    .code-block {
+      background: #1f2a2e;
+      border-radius: 1.5rem;
+      margin: 1.8rem 0 1.8rem;
+      padding: 1.2rem 1.5rem;
+      box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255,255,200,0.1);
+      transition: all 0.2s;
+      border-left: 6px solid #e6b87a;
+    }
+
+    .code-label {
+      font-family: 'Fira Code', 'Courier New', monospace;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      background: #e6b87a30;
+      display: inline-block;
+      padding: 0.2rem 0.9rem;
+      border-radius: 30px;
+      color: #ffdfb3;
+      margin-bottom: 0.8rem;
+    }
+
+    .code-snippet {
+      font-family: 'Fira Code', 'Courier New', monospace;
+      color: #d6e6e6;
+      font-size: 0.9rem;
+      line-height: 1.6;
+      background: #0e161a;
+      padding: 1rem 1.2rem;
+      border-radius: 1.2rem;
+      white-space: pre-wrap;
+      word-break: break-word;
+      text-shadow: 0 1px 0 #00000020;
+    }
+
+    .code-snippet span.keyword {
+      color: #f3b37c;
+    }
+
+    .code-snippet span.func {
+      color: #b3dee2;
+    }
+
+    .code-snippet span.string {
+      color: #c2e0a8;
+    }
+
+    .dubai-quote {
+      background: #f8efe6;
+      border-radius: 1.6rem;
+      padding: 1rem 1.8rem;
+      margin: 1.5rem 0 0rem;
+      text-align: center;
+      font-style: italic;
+      font-weight: 500;
+      color: #936e48;
+      border: 1px solid #f0dbbc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .dubai-quote span:first-child {
+      font-size: 1.6rem;
+    }
+
+    .signature {
+      margin-top: 2rem;
+      text-align: right;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      font-weight: 500;
+      color: #a75f38;
+      border-top: 2px dotted #f7dbb5;
+      padding-top: 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+    }
+
+    .signature .heart-small {
+      color: #e05a3a;
+      animation: gentleBeat 1.2s infinite;
+      display: inline-block;
+    }
+
+    .mom-name {
+      font-size: 1rem;
+      background: #f7e3d4;
+      padding: 0.3rem 0.9rem;
+      border-radius: 60px;
+      font-family: monospace;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.75rem;
+      color: #bf9a72;
+      margin-top: 1.8rem;
+      letter-spacing: 0.5px;
+    }
+
+    /* responsive touch */
+    @media (max-width: 550px) {
+      .card-inner {
+        padding: 1.8rem 1.3rem;
+      }
+      h1 {
+        font-size: 2rem;
+      }
+      .message-section {
+        padding: 1rem 1.2rem;
+      }
+      .code-snippet {
+        font-size: 0.75rem;
+        padding: 0.8rem 1rem;
+      }
+      .signature {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+    }
+
+    /* subtle shimmer effect on card border */
+    @keyframes softShine {
+      0% { border-color: rgba(230, 184, 122, 0.3); }
+      100% { border-color: rgba(230, 184, 122, 0.8); }
+    }
+    .gift-card {
+      animation: softShine 3s infinite alternate;
+    }
+[5/2/2026 11:31 PM] Yeabsra Desalegn: /* custom bullet for mom’s strengths */
+    .strength-badge {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin: 1rem 0 0.5rem;
+      justify-content: center;
+    }
+    .strength-item {
+      background: #fff1e6;
+      border-radius: 40px;
+      padding: 0.3rem 1rem;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: #aa6f45;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+    }
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="gift-card">
+  <div class="card-accent"></div>
+  <div class="card-inner">
+    
+    <div class="dubai-badge">
+      <span>🇦🇪</span> DUBAI ✦ ABU DHABI SKY <span>🌙</span>
+    </div>
+
+    <h1>
+      For You, Mom 
+      <span class="heart-icon">❤️</span>
+    </h1>
+    <div style="text-align: center;">
+      <div class="subhead">✦ working miles away · forever close in my heart ✦</div>
+    </div>
+
+    <div class="message-section">
+      <p>
+        <span class="highlight-mom">To my incredible mother</span> — Every sunset in Dubai reminds me of your strength, 
+        every skyscraper reflects your ambition. I know you’re working so hard there, crafting a beautiful future 
+        for us, and I want you to know: <strong>I see you, I admire you, and I carry your love in every single line of code I write.</strong>
+      </p>
+      <p>
+        While you shine under the Dubai lights, miles away, my heart beats with pride. You teach me resilience, 
+        kindness, and the art of never giving up. I hope this small digital gift wraps you in a warm hug, 
+        like the one we’ll share very soon. 🤍
+      </p>
+      <div class="strength-badge">
+        <span class="strength-item">✨ your dedication ✨</span>
+        <span class="strength-item">🌹 your endless love 🌹</span>
+        <span class="strength-item">🌟 your courage 🌟</span>
+      </div>
+    </div>
+
+    <!-- coding tribute section - a beautiful merge of love and programming -->
+    <div class="code-block">
+      <div class="code-label">
+        💻 // crafted with codes & endless love
+      </div>
+      <div class="code-snippet">
+        <span class="keyword">function</span> <span class="func">heartForMom</span>() { <br>
+        &nbsp;&nbsp;  <span class="keyword">let</span> distance = <span class="string">"Dubai → Home"</span>;<br>
+        &nbsp;&nbsp;  <span class="keyword">let</span> love = <span class="string">"∞ (infinite)"</span>;<br>
+        &nbsp;&nbsp;  <span class="keyword">while</span>(mom.isWorkingHard) { <br>
+        &nbsp;&nbsp;&nbsp;&nbsp;      admiration++; <br>
+        &nbsp;&nbsp;&nbsp;&nbsp;      mom.happiness += 1; <br>
+        &nbsp;&nbsp;&nbsp;&nbsp;      console.<span class="func">log</span>(<span class="string">I'm so proud of you, Mom! 💖</span>); <br>
+        &nbsp;&nbsp;  } <br>
+        &nbsp;&nbsp;  <span class="keyword">return</span> <span class="string">"You are my greatest inspiration"</span>;<br>
+        } <br>
+        <span class="func">heartForMom</span>();
+      </div>
+    </div>
+
+    <div class="dubai-quote">
+      <span>🏙️✨</span> “Dubai may glitter with gold, but my greatest treasure is your love.” ✨🏙️
+      <span>🇦🇪</span>
+    </div>
+
+    <div class="signature">
+      <div class="mom-name">
+        🌷 my superhero, always 🌷
+      </div>
+      <div>
+        with endless love, <span class="heart-small">❤️</span> your child
+      </div>
+    </div>
+
+    <footer>
+      ✦ every commit & every pixel → dedicated to you, mom. from my heart to Dubai ✦
+    </footer>
+  </div>
+</div>
+</body>
+</html>
